@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/stations"
+  to = "/.netlify/functions/stations"
+  status = 200
+
+[[redirects]]
+  from = "/api/sync/:code"
+  to = "/.netlify/functions/sync?code=:code"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

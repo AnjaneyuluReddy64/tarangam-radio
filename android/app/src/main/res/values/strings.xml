@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KVR</string>
+    <string name="title_activity_main">KVR</string>
+    <string name="package_name">com.tarangam.radio</string>
+    <string name="custom_url_scheme">com.tarangam.radio</string>
+    <string name="widget_description">One-tap play for your radio: previous, play/pause and next.</string>
+</resources>

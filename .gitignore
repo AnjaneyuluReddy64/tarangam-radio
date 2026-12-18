@@ -1,0 +1,14 @@
+node_modules
+dist
+android/keystore.properties
+android/*.jks
+android/app/build
+ios/App/Pods
+ios/DerivedData
+ios/App/build
+android/.gradle
+android/build
+android/local.properties
+.DS_Store
+.env*
+*.keystore
